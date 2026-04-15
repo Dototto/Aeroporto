@@ -4,6 +4,8 @@ from it.corso.progetto.persona.CartaDImbarco import CartaDImbarco
 from it.corso.progetto.persona.Crew import Crew
 from it.corso.progetto.persona.Passeggero import Passeggero
 
+import requests
+
 
 def main():
     aereo = Aereo(500, "AZ123", 2)
